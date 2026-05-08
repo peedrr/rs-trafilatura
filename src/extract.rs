@@ -877,7 +877,7 @@ fn compute_extraction_quality_ml(
 
 /// Original heuristic extraction quality score (0.0 - 1.0).
 /// Used as one of 27 features for the ML quality predictor.
-fn compute_extraction_quality_heuristic(
+pub fn compute_extraction_quality_heuristic(
     content_text: &str,
     content_html: Option<&str>,
     html_len: usize,
