@@ -82,6 +82,7 @@ pub(crate) mod link_density;
 pub use error::{Error, Result};
 pub use options::Options;
 pub use result::{ExtractResult, ImageData, Metadata};
+pub use extract::compute_extraction_quality_heuristic;
 
 /// Extracts main content from an HTML document using default options.
 ///
