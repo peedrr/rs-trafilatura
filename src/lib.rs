@@ -41,7 +41,7 @@
 //! F1 0.893 on a 511-page held-out test set confirms generalization.
 
 mod error;
-mod extract;
+pub mod extract;
 mod options;
 mod patterns;
 mod result;
